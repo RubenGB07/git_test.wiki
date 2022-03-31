@@ -1,0 +1,1 @@
+Para ver la version se pone el comando git version. Para crear tu primer repositorio tienes que poner en el terminal git init y despues git add. Para añadir un commit el comando git commit -m "el nombre de tu commit". Y para ver la lista de commits que tienes git log. 
