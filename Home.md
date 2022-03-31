@@ -1,0 +1,1 @@
+Para instalarlo tienes que ir a la pagina de github y lo descargas desde ahí dependiendo del entorno que utilices. Después en el entorno donde esta el control de código fuente puedes abrir una carpeta pero primero hay que crearla con el comando mkdir git_test y ya te puedes mover a ella y lo inicializas.
