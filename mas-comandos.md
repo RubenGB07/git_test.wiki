@@ -1,0 +1,1 @@
+También puedes viajar a través de commits con el comando git reset --mixed y el comando del commit que quieres ir por ejemplo f52f3da. para renombrar archivos git mv nombreoriginal.vue nombreNuevo.vue y para eliminar archivos git rm nombreArchivo.vue
